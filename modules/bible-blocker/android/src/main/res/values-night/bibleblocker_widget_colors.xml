@@ -1,0 +1,13 @@
+<resources>
+  <!-- Mirrors src/theme/tokens.ts (dark): candle-lit brown-black, never pure black. -->
+  <color name="bibleblocker_w_bg">#16110D</color>
+  <color name="bibleblocker_w_line">#3A2F25</color>
+  <color name="bibleblocker_w_ink">#F1E6D2</color>
+  <color name="bibleblocker_w_ink_soft">#B9AA93</color>
+  <color name="bibleblocker_w_rubric">#E5674F</color>
+  <color name="bibleblocker_w_on_rubric">#1C0E09</color>
+  <color name="bibleblocker_w_moss">#9DBE82</color>
+  <color name="bibleblocker_w_moss_soft">#26301D</color>
+  <color name="bibleblocker_w_sunk">#100C09</color>
+  <color name="bibleblocker_w_gold">#DDAE50</color>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Alvorada mark (src/components/Sunrise.tsx): rubric half-sun, gold rays, ink horizon. Follows day/night colours. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+  android:width="48dp" android:height="36dp" android:viewportWidth="120" android:viewportHeight="90">
+  <path android:strokeColor="@color/bibleblocker_w_gold" android:strokeWidth="2.5" android:strokeLineCap="round" android:pathData="M28.59,64.99 L17.50,60.40"/>
+  <path android:strokeColor="@color/bibleblocker_w_gold" android:strokeWidth="2.5" android:strokeLineCap="round" android:pathData="M35.96,53.96 L27.47,45.47"/>
+  <path android:strokeColor="@color/bibleblocker_w_gold" android:strokeWidth="2.5" android:strokeLineCap="round" android:pathData="M46.99,46.59 L42.40,35.50"/>
+  <path android:strokeColor="@color/bibleblocker_w_gold" android:strokeWidth="2.5" android:strokeLineCap="round" android:pathData="M60.00,44.00 L60.00,32.00"/>
+  <path android:strokeColor="@color/bibleblocker_w_gold" android:strokeWidth="2.5" android:strokeLineCap="round" android:pathData="M73.01,46.59 L77.60,35.50"/>
+  <path android:strokeColor="@color/bibleblocker_w_gold" android:strokeWidth="2.5" android:strokeLineCap="round" android:pathData="M84.04,53.96 L92.53,45.47"/>
+  <path android:strokeColor="@color/bibleblocker_w_gold" android:strokeWidth="2.5" android:strokeLineCap="round" android:pathData="M91.41,64.99 L102.50,60.40"/>
+  <path android:fillColor="@color/bibleblocker_w_rubric" android:pathData="M28,78a32,32 0,0 1,64 0Z"/>
+  <path android:strokeColor="@color/bibleblocker_w_ink" android:strokeWidth="2.5" android:strokeLineCap="round" android:pathData="M10,78 L110,78"/>
+</vector>

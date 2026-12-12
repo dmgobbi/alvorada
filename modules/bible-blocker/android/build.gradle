@@ -1,0 +1,21 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'expo.modules.bibleblocker'
+version = '1.0.0'
+
+android {
+  namespace "expo.modules.bibleblocker"
+  defaultConfig {
+    versionCode 1
+    versionName "1.0.0"
+  }
+}
+
+dependencies {
+  // ComponentActivity + OnBackPressedDispatcher for the read-first screen. Same version the app already resolves
+  // (react-android -> appcompat), so this adds no new library to the APK.
+  implementation "androidx.activity:activity:1.8.1"
+}

@@ -1,0 +1,9 @@
+<resources>
+  <style name="BibleBlockerTheme" parent="android:Theme.Material.NoActionBar">
+    <item name="android:windowBackground">@color/bibleblocker_w_bg</item>
+    <item name="android:statusBarColor">@color/bibleblocker_w_bg</item>
+    <item name="android:navigationBarColor">@color/bibleblocker_w_bg</item>
+    <item name="android:windowLightStatusBar">false</item>
+    <item name="android:windowAnimationStyle">@android:style/Animation.Activity</item>
+  </style>
+</resources>
